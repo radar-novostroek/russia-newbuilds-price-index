@@ -1,0 +1,38 @@
+city,slug,developers_count,projects_count,active_flats,avg_price_m2_rub,price_change_30d_pct,discounted_flats,discounted_share_pct,avg_discount_pct,max_discount_pct,url
+Москва,moskva,60,295,46031,684606,0.84,24339,52.9,14.4,42.0,https://www.radar-novostroek.ru/novostrojki/moskva
+Санкт-Петербург,spb,17,146,24494,407255,1.46,9639,39.4,16.3,33.0,https://www.radar-novostroek.ru/novostrojki/spb
+Московская область,moskovskaya-oblast,25,105,23746,265453,2.06,9646,40.6,14.4,40.0,https://www.radar-novostroek.ru/novostrojki/moskovskaya-oblast
+Краснодар,krasnodar,7,29,21656,188175,0.64,493,2.3,26.0,30.0,https://www.radar-novostroek.ru/novostrojki/krasnodar
+Ростов-на-Дону,rostov-na-donu,4,6,14804,129895,-1.52,109,0.7,10.7,10.7,https://www.radar-novostroek.ru/novostrojki/rostov-na-donu
+Екатеринбург,ekaterinburg,17,87,14056,187240,0.59,6738,47.9,12.1,39.2,https://www.radar-novostroek.ru/novostrojki/ekaterinburg
+Ленинградская область,leningradskaya-oblast,15,30,10181,206621,-0.44,2468,24.2,11.4,33.0,https://www.radar-novostroek.ru/novostrojki/leningradskaya-oblast
+Тюмень,tyumen,6,30,9317,171910,-1.43,6807,73.1,9.1,30.0,https://www.radar-novostroek.ru/novostrojki/tyumen
+Рязань,ryazan,3,30,6234,137752,0.0,1904,30.5,13.4,20.0,https://www.radar-novostroek.ru/novostrojki/ryazan
+Тула,tula,4,31,5573,166517,-0.8,1951,35.0,18.2,20.0,https://www.radar-novostroek.ru/novostrojki/tula
+Ижевск,izhevsk,3,20,5451,143272,0.42,373,6.8,12.0,20.0,https://www.radar-novostroek.ru/novostrojki/izhevsk
+Самара,samara,2,14,4569,158674,0.0,0,0.0,,,https://www.radar-novostroek.ru/novostrojki/samara
+Казань,kazan,7,30,4281,254451,-2.81,759,17.7,14.5,30.0,https://www.radar-novostroek.ru/novostrojki/kazan
+Мытищи,mytishchi,5,8,3923,267294,0.72,500,12.7,20.1,31.0,https://www.radar-novostroek.ru/novostrojki/mytishchi
+Пермь,perm,6,15,3814,187630,0.3,271,7.1,13.8,34.0,https://www.radar-novostroek.ru/novostrojki/perm
+Новороссийск,novorossijsk,4,7,3762,218953,-1.01,689,18.3,20.4,30.0,https://www.radar-novostroek.ru/novostrojki/novorossijsk
+Воронеж,voronezh,1,24,3433,149935,0.0,449,13.1,9.9,25.0,https://www.radar-novostroek.ru/novostrojki/voronezh
+Пенза,penza,2,11,3018,133270,0.21,18,0.6,5.2,5.5,https://www.radar-novostroek.ru/novostrojki/penza
+Новосибирск,novosibirsk,4,26,2909,171821,6.65,490,16.8,9.8,27.0,https://www.radar-novostroek.ru/novostrojki/novosibirsk
+Красногорск,krasnogorsk,7,16,2610,347860,2.83,1850,70.9,18.9,35.0,https://www.radar-novostroek.ru/novostrojki/krasnogorsk
+Владивосток,vladivostok,6,16,2604,226334,-8.39,1608,61.8,14.8,22.0,https://www.radar-novostroek.ru/novostrojki/vladivostok
+Калининград,kaliningrad,4,4,2381,180460,3.4,115,4.8,6.5,10.0,https://www.radar-novostroek.ru/novostrojki/kaliningrad
+Химки,himki,4,7,2299,306199,0.6,1469,63.9,8.9,25.0,https://www.radar-novostroek.ru/novostrojki/himki
+Астрахань,astrahan,2,8,2201,160110,0.12,41,1.9,14.3,21.6,https://www.radar-novostroek.ru/novostrojki/astrahan
+Хабаровск,habarovsk,3,10,1790,181105,0.6,1010,56.4,5.7,18.0,https://www.radar-novostroek.ru/novostrojki/habarovsk
+Смоленск,smolensk,1,9,1259,129365,0.0,102,8.1,11.7,18.2,https://www.radar-novostroek.ru/novostrojki/smolensk
+Волгоград,volgograd,3,8,1158,138690,0.0,90,7.8,12.4,20.0,https://www.radar-novostroek.ru/novostrojki/volgograd
+Омск,omsk,6,6,1121,190714,-2.33,375,33.5,13.4,20.0,https://www.radar-novostroek.ru/novostrojki/omsk
+Ульяновск,ulyanovsk,2,11,1096,133322,0.0,78,7.1,9.0,20.2,https://www.radar-novostroek.ru/novostrojki/ulyanovsk
+Котельники,kotelniki,2,5,1075,279497,0.11,456,42.4,10.5,20.9,https://www.radar-novostroek.ru/novostrojki/kotelniki
+Архангельск,arhangelsk,1,14,1029,182611,1.68,602,58.5,8.7,18.0,https://www.radar-novostroek.ru/novostrojki/arhangelsk
+Уфа,ufa,4,7,1027,176597,0.07,310,30.2,15.5,36.0,https://www.radar-novostroek.ru/novostrojki/ufa
+Люберцы,lyubertsy,5,6,962,223644,1.0,2,0.2,14.0,18.0,https://www.radar-novostroek.ru/novostrojki/lyubertsy
+Барнаул,barnaul,2,9,790,196213,0.0,374,47.3,6.6,7.0,https://www.radar-novostroek.ru/novostrojki/barnaul
+Нижний Новгород,nizhnij-novgorod,5,8,751,289146,-10.68,596,79.4,16.4,28.8,https://www.radar-novostroek.ru/novostrojki/nizhnij-novgorod
+Северодвинск,severodvinsk,1,7,437,149126,2.54,360,82.4,9.9,18.0,https://www.radar-novostroek.ru/novostrojki/severodvinsk
+Ярославль,yaroslavl,4,5,359,145485,1.07,55,15.3,5.1,10.0,https://www.radar-novostroek.ru/novostrojki/yaroslavl

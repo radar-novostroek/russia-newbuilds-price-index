@@ -1,0 +1,64 @@
+{
+  "profile": "tabular-data-package",
+  "name": "russia-newbuilds-price-index",
+  "title": "Russia New-Build Housing Price Index (Радар новостроек)",
+  "description": "Open aggregated primary real estate price and discount dataset across 37 Russian cities and 100 developers. Snapshot: 2026-12-31.",
+  "homepage": "https://www.radar-novostroek.ru/analytics/price-dynamics",
+  "version": "2026.12.31",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Радар новостроек — ежедневный мониторинг витрин застройщиков РФ",
+      "path": "https://www.radar-novostroek.ru"
+    }
+  ],
+  "keywords": [
+    "real estate",
+    "housing prices",
+    "russia",
+    "new builds",
+    "новостройки",
+    "цены на недвижимость",
+    "скидки застройщиков"
+  ],
+  "resources": [
+    {
+      "name": "cities_summary",
+      "path": "data/cities_summary.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "City/region-level summary of active new-build listings, avg price per m2, 30d dynamics and discounts."
+    },
+    {
+      "name": "developers_summary",
+      "path": "data/developers_summary.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Developer-level summary across Russian residential developers."
+    },
+    {
+      "name": "monthly_market_index",
+      "path": "data/monthly_market_index.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Monthly Russia-wide new-build average price per m2 (total and by room count) and average discount."
+    },
+    {
+      "name": "monthly_regions_index",
+      "path": "data/monthly_regions_index.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Monthly average price per m2 and discount series by Russian region slug."
+    }
+  ]
+}
